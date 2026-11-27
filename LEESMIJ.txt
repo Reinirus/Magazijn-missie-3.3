@@ -1,0 +1,33 @@
+MAGAZIJN MISSIE — GITHUB EN OFFLINE
+===================================
+
+NIEUW: ANONIEM RESULTAATBLAD
+- De app vraagt geen naam, e-mailadres of leerlingnummer.
+- Iedere leerling krijgt automatisch een willekeurige pogingcode.
+- Magazijn en Winkel & balie komen samen op één resultaatblad.
+- De uitdraai toont score, afgeronde onderdelen, fouten, veiligheidsstops en hulp.
+- Kies Print resultaat / PDF om te printen of via de browser als PDF te bewaren.
+- Schrijf de naam pas met pen op de papieren uitdraai.
+- Kies daarna Afronden en wissen. Ook het sluiten van het tabblad wist de sessie.
+
+OFFLINE GEBRUIKEN OP WINDOWS
+1. Pak dit ZIP-bestand helemaal uit.
+2. Laat alle bestanden bij elkaar in dezelfde map staan.
+3. Dubbelklik op START-MAGAZIJN-WINDOWS.bat.
+4. De app opent vanzelf in de standaardbrowser.
+5. Laat het zwarte venster tijdens de les open.
+6. Sluit dat venster na de les.
+
+GITHUB PAGES
+1. Maak een nieuwe repository.
+2. Upload alle uitgepakte bestanden naar de hoofdmap.
+3. Open Settings en daarna Pages.
+4. Kies Deploy from a branch, branch main en map /(root).
+5. Sla de instelling op.
+
+PRIVACY
+De app gebruikt alleen tijdelijke sessionStorage in het geopende tabblad.
+Er gaat geen leerlingresultaat naar een server of database. De geprinte of als
+PDF opgeslagen uitdraai valt daarna onder de gewone afspraken van de school.
+
+Versie: anonieme resultaatuitdraai — 27 november 2026
